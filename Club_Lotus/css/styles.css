@@ -1,0 +1,332 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --fondo-base: #010c11;
+  --fondo-oscuro: #1f0032;
+  --fondo-tarjeta: #1f0032;
+  --fondo-vino: #1f0032;
+  --color-morado: rgb(139, 53, 232);
+  --color-claro: rgb(216, 226, 241);
+  --color-dorado-hover: #b38d4f;
+  --texto-crema: #F2EAD9;
+  --texto-suave: rgba(242, 234, 217, 0.78);
+  --borde-suave: rgba(197, 160, 99, 0.25);
+}
+
+/* Estilos base */
+body {
+  background-color: var(--fondo-base);
+  color: var(--texto-crema);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .fuente-titulo {
+  font-family: 'Cinzel', serif;
+  letter-spacing: 0.04em;
+}
+
+/* Título principal de portada */
+.titulo-portada {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(2.8rem, 6.8vw, 5.4rem);
+  font-weight: 800;
+  line-height: 1.02;
+  color: var(--texto-crema);
+  text-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.titulo-portada span {
+  color: var(--color-claro);
+}
+
+.subtitulo-seccion {
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-claro);
+  font-weight: 600;
+}
+
+/* Utilidades de color */
+.texto-destacado {
+  color: var(--color-claro) !important;
+}
+
+.texto-crema {
+  color: var(--texto-crema) !important;
+}
+
+.texto-suave {
+  color: var(--texto-suave) !important;
+}
+
+.fondo-oscuro {
+  background-color: var(--fondo-oscuro) !important;
+}
+
+.fondo-degradado {
+  background: linear-gradient(135deg, var(--fondo-vino), var(--fondo-oscuro)) !important;
+}
+
+/* Barra de navegación */
+.barra-navegacion {
+  background-color: #040101;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--borde-suave);
+}
+
+.barra-navegacion .navbar-brand {
+  color: var(--texto-crema);
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.barra-navegacion .nav-link {
+  color: var(--texto-suave);
+  font-weight: 500;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  transition: all 0.25s ease;
+}
+
+.barra-navegacion .nav-link:hover,
+.barra-navegacion .nav-link.active {
+  color: var(--color-claro);
+  background-color: rgba(197, 160, 99, 0.1);
+}
+
+.navbar-toggler {
+  border-color: rgba(197, 160, 99, 0.45);
+}
+
+.navbar-toggler-icon {
+  filter: invert(88%) sepia(24%) saturate(514%) hue-rotate(348deg) brightness(95%) contrast(90%);
+}
+
+/* Botones */
+.boton-principal {
+  background-color: var(--color-claro);
+  color: var(--fondo-oscuro);
+  font-weight: 700;
+  border: 2px solid var(--color-claro);
+  border-radius: 0.5rem;
+  padding: 0.65rem 1.45rem;
+  transition: all 0.25s ease;
+}
+
+.boton-principal:hover {
+  background-color: var(--color-dorado-hover);
+  border-color: var(--color-dorado-hover);
+  color: var(--fondo-oscuro);
+  transform: translateY(-2px);
+}
+
+.boton-borde {
+  background-color: transparent;
+  color: var(--texto-crema);
+  font-weight: 600;
+  border: 1.5px solid rgba(242, 234, 217, 0.45);
+  border-radius: 0.5rem;
+  padding: 0.65rem 1.45rem;
+  transition: all 0.25s ease;
+}
+
+.boton-borde:hover {
+  border-color: var(--color-claro);
+  color: var(--color-claro);
+  transform: translateY(-2px);
+}
+
+/* Tarjetas */
+.tarjeta {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-crema);
+  border: 1px solid var(--borde-suave);
+  border-radius: 0.9rem;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-claro);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+}
+
+.tarjeta .card-img-top {
+  border-top-left-radius: calc(0.9rem - 1px);
+  border-top-right-radius: calc(0.9rem - 1px);
+  object-fit: cover;
+  height: 210px;
+}
+
+.tarjeta-destacada {
+  background-color: var(--fondo-oscuro);
+  border: 1.5px solid var(--color-claro);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+}
+
+/* Etiquetas */
+.etiqueta-clara {
+  background-color: var(--color-claro);
+  color: var(--fondo-oscuro);
+  font-weight: 700;
+}
+
+.etiqueta-morada {
+  background-color: var(--color-morado);
+  color: var(--texto-crema);
+  border: 1px solid rgba(197, 160, 99, 0.35);
+  font-weight: 500;
+}
+
+/* Portada y cabeceras */
+.portada {
+  background: url('../img/lotusp.jpg') center/cover no-repeat;
+  border-bottom: 1px solid var(--borde-suave);
+  padding: 6.8rem 0 4.8rem;
+}
+
+.cabecera-pagina {
+  background: radial-gradient(circle at top left, rgba(128, 0, 32, 0.45), transparent 55%),
+              var(--fondo-oscuro);
+  border-bottom: 1px solid var(--borde-suave);
+  padding: 6.2rem 0 3rem;
+}
+
+/* Contador */
+.caja-contador {
+  background-color: var(--fondo-base);
+  border: 1px solid var(--borde-suave);
+  border-radius: 0.7rem;
+  padding: 0.9rem 0.5rem;
+}
+
+.numero-contador {
+  font-family: 'Cinzel', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-claro);
+  line-height: 1.05;
+}
+
+/* Línea separadora */
+.linea-separadora {
+  width: 70px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-claro), var(--color-morado));
+  margin: 0.8rem 0 1.25rem;
+}
+
+/* Pestañas de La Carta */
+.pestanas-carta .nav-link {
+  color: var(--texto-crema);
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde-suave);
+  margin: 0.25rem;
+  border-radius: 2rem;
+  padding: 0.55rem 1.25rem;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.pestanas-carta .nav-link:hover {
+  border-color: var(--color-claro);
+  color: var(--color-claro);
+}
+
+.pestanas-carta .nav-link.active {
+  background-color: var(--color-claro);
+  color: var(--fondo-oscuro);
+  border-color: var(--color-claro);
+}
+
+/* Acordeón */
+.acordeon-club .accordion-item {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-crema);
+  border: 1px solid var(--borde-suave);
+  margin-bottom: 0.75rem;
+  border-radius: 0.75rem !important;
+  overflow: hidden;
+}
+
+.acordeon-club .accordion-button {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-crema);
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.acordeon-club .accordion-button:not(.collapsed) {
+  background-color: var(--fondo-oscuro);
+  color: var(--color-claro);
+}
+
+.acordeon-club .accordion-button::after {
+  filter: invert(88%) sepia(24%) saturate(514%) hue-rotate(348deg) brightness(95%) contrast(90%);
+}
+
+/* Formularios y ventanas modales */
+.campo-formulario,
+.selector-formulario {
+  background-color: var(--fondo-base);
+  color: var(--texto-crema);
+  border: 1px solid var(--borde-suave);
+  border-radius: 0.5rem;
+}
+
+.campo-formulario:focus,
+.selector-formulario:focus {
+  background-color: var(--fondo-base);
+  color: var(--texto-crema);
+  border-color: var(--color-claro);
+  box-shadow: 0 0 0 0.2rem rgba(197, 160, 99, 0.2);
+}
+
+.campo-formulario::placeholder {
+  color: rgba(242, 234, 217, 0.45);
+}
+
+.ventana-modal .modal-content {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-crema);
+  border: 1px solid var(--color-claro);
+  border-radius: 1rem;
+}
+
+.ventana-modal .modal-header,
+.ventana-modal .modal-footer {
+  border-color: var(--borde-suave);
+}
+
+/* Pie de página */
+.pie-pagina {
+  background-color: var(--fondo-oscuro);
+  border-top: 1px solid var(--borde-suave);
+  color: var(--texto-suave);
+}
+
+.pie-pagina a {
+  color: var(--texto-suave);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.pie-pagina a:hover {
+  color: var(--color-claro);
+}
+
+
+.cabecera-pagina.fondo-nochevieja {
+  background-image: url("../img/baner.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-color: #1f0032 !important;
+  padding-top: 7.5rem !important;
+  padding-bottom: 4.5rem !important;
+}
+

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Club | The Velvet Lotus</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg barra-navegacion fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/flor.png" alt="Logo de The Velvet Lotus" height="80">
+        <span>THE VELVET LOTUS</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="club.html">El Club</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="carta.html">La Carta</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nochevieja.html">Nochevieja</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn boton-principal btn-sm px-3 py-2" href="entradas.html">
+              <i class="bi bi-ticket-perforated-fill me-1"></i> Entradas
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <header class="cabecera-pagina">
+    <div class="container pt-3">
+      <span class="subtitulo-seccion">Nuestro espacio</span>
+      <h1 class="display-3 fw-bold mt-1 mb-2">El Club</h1>
+      <div class="linea-separadora"></div>
+      <p class="lead texto-suave col-lg-8 mb-0">
+        The Velvet Lotus es un exclusivo club/Bar clandestino donde la elegancia nocturna se fusiona con el espíritu rebelde del rock y vive la noche con intensidad.
+      </p>
+    </div>
+  </header>
+
+  
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-7">
+          <div id="carruselVelvet" class="carousel slide rounded-4 overflow-hidden border" style="border-color: var(--borde-suave) !important;" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carruselVelvet" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Zona 1"></button>
+              <button type="button" data-bs-target="#carruselVelvet" data-bs-slide-to="1" aria-label="Zona 2"></button>
+              <button type="button" data-bs-target="#carruselVelvet" data-bs-slide-to="2" aria-label="Zona 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/barra.jpg" class="d-block w-100" style="height: 390px; object-fit: cover;" alt="Barra principal de The Velvet Lotus">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                  <h5 class="mb-1">La Barra Principal</h5>
+                  <p class="small mb-0">Tragos preparados al momento y atención directa.</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img src="img/escenario .jpg" class="d-block w-100" style="height: 390px; object-fit: cover;" alt="Sala de rock y metal">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                  <h5 class="mb-1">Escenario principal</h5>
+                  <p class="small mb-0">Potencia y nitidez para sesiones de rock clásico, hard rock y metal.</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img src="img/mesas.jpg" class="d-block w-100" style="height: 390px; object-fit: cover;" alt="Zona de mesas y reservados">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded-3 p-3">
+                  <h5 class="mb-1">Zona de Mesas</h5>
+                  <p class="small mb-0">Espacios cómodos para grupos y noches de celebración.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <span class="subtitulo-seccion">Identidad del club</span>
+          <h2 class="h1 mt-1">Rock, terciopelo y carácter</h2>
+          <div class="linea-separadora"></div>
+          <p class="texto-suave">
+            <strong>The Velvet Lotus</strong> combina la fuerza del rock y el metal con una ambientación sobria en tonos borgoña, carbón y dorado.
+          </p>
+          <p class="texto-suave">
+            Aquí importa la música, la comodidad de la sala y el buen trato desde que cruzas la entrada hasta el cierre.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-5 fondo-oscuro border-top border-bottom" style="border-color: var(--borde-suave) !important;">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-5">
+          <div class="card tarjeta h-100 p-4">
+            <span class="subtitulo-seccion">Apertura</span>
+            <h2 class="h2 mt-1 mb-3">Horarios</h2>
+            <div class="linea-separadora"></div>
+
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item bg-transparent texto-crema d-flex justify-content-between px-0" style="border-color: var(--borde-suave);">
+                <span>Lunes</span>
+                <span class="texto-suave">Cerrado</span>
+              </li>
+              <li class="list-group-item bg-transparent texto-crema d-flex justify-content-between px-0" style="border-color: var(--borde-suave);">
+                <span>Miercoles y Jueves</span>
+                <span>9:00 pm – 03:00 am</span>
+              </li>
+              <li class="list-group-item bg-transparent texto-crema d-flex justify-content-between px-0" style="border-color: var(--borde-suave);">
+                <span>Viernes y Sábado</span>
+                <span>8:00 pm – 05:30 am</span>
+              </li>
+              <li class="list-group-item bg-transparent texto-crema d-flex justify-content-between px-0" style="border-color: var(--borde-suave);">
+                <span>Domingo</span>
+                <span>7:00 pm – 01:30 am</span>
+              </li>
+              <li class="list-group-item bg-transparent texto-destacado fw-semibold d-flex justify-content-between px-0 border-0">
+                <span>Especial 31 de Diciembre</span>
+                <span>7:00 pm – 06:30 am</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card tarjeta h-100 p-4">
+            <span class="subtitulo-seccion">Cómo llegar</span>
+            <h2 class="h2 mt-1 mb-3">Ubicación</h2>
+            <div class="linea-separadora"></div>
+            <p class="texto-suave small mb-3">
+              <i class="bi bi-geo-alt-fill texto-destacado me-1"></i> <strong>Calle del Loto, 27</strong> · Zona Centro.
+            </p>
+
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden border" style="border-color: var(--borde-suave) !important;">
+              <img src="https://i.blogs.es/a7b776/google-maps-portada/840_560.jpeg" alt="Mapa de ubicación del club">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="pie-pagina pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <a class="text-decoration-none texto-crema fs-3 fw-bold d-inline-flex align-items-center gap-2 mb-2 fuente-titulo" href="index.html">
+            <img src="img/flor.png" alt="Logo de The Velvet Lotus" height="50">
+            <span>THE VELVET LOTUS</span>
+          </a>
+          <p class="small mb-3">
+            Club/Bar con estética oscura y elegante. Buena música, tragos firmes y noches largas.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 texto-crema text-uppercase mb-3">Horarios</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><strong class="texto-crema">Jueves:</strong> 20:00h – 03:00h</li>
+            <li><strong class="texto-crema">Viernes y Sábado:</strong> 21:00h – 05:30h</li>
+            <li><strong class="texto-destacado">31 Diciembre:</strong> 23:00h – 06:30h</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 texto-crema text-uppercase mb-3">Ubicación</h4>
+          <p class="small mb-2">
+            <i class="bi bi-geo-alt me-1 texto-destacado"></i> Calle del Loto, 27<br>Zona Centro
+          </p>
+          <p class="small mb-0">
+            <i class="bi bi-envelope me-1 texto-destacado"></i> contacto@thevelvetlotus.com
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Carta | The Velvet Lotus</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg barra-navegacion fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="img/flor.png" alt="Logo de The Velvet Lotus" height="80">
+        <span>THE VELVET LOTUS</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="club.html">El Club</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="carta.html">La Carta</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="nochevieja.html">Nochevieja</a>
+          </li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn boton-principal btn-sm px-3 py-2" href="entradas.html">
+              <i class="bi bi-ticket-perforated-fill me-1"></i> Entradas
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+ 
+  <header class="cabecera-pagina">
+    <div class="container pt-3">
+      <span class="subtitulo-seccion">Barra &amp; Cocina Nocturna</span>
+      <h1 class="display-3 fw-bold mt-1 mb-2">La Carta</h1>
+      <div class="linea-separadora"></div>
+      <p class="lead texto-suave col-lg-8 mb-0">
+        Tragos con carácter, cervezas bien frías y opciones para acompañar la noche mientras suena el rock y el metal en la sala.
+      </p>
+    </div>
+  </header>
+
+ 
+  <section class="py-5">
+    <div class="container">
+
+      
+      <ul class="nav nav-pills pestanas-carta justify-content-center mb-5" id="pestanasCarta" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-tragos" data-bs-toggle="pill" data-bs-target="#panel-tragos" type="button" role="tab" aria-controls="panel-tragos" aria-selected="true">
+            <i class="bi bi-cup-straw me-1"></i> Tragos &amp; Cócteles
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-cervezas" data-bs-toggle="pill" data-bs-target="#panel-cervezas" type="button" role="tab" aria-controls="panel-cervezas" aria-selected="false">
+            <i class="bi bi-droplet-half me-1"></i> Cervezas
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-picoteo" data-bs-toggle="pill" data-bs-target="#panel-picoteo" type="button" role="tab" aria-controls="panel-picoteo" aria-selected="false">
+            <i class="bi bi-egg-fried me-1"></i> Picoteo Nocturno
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="contenidoCarta">
+
+       
+        <div class="tab-pane fade show active" id="panel-tragos" role="tabpanel" aria-labelledby="tab-tragos">
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/236x/b8/0d/6d/b80d6db9a2da37bd7f5749d9273e14d6.jpg" class="card-img-top" alt="Cóctel Manhattan">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-clara">ESPECIALIDAD</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">11 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Manhattan</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Sofisticación pura en copa de cóctel. Una mezcla sedosa y robusta de whisky de centeno, vermut rojo dulce
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/1200x/34/b6/6e/34b66e0a0394fdbac5c9c9e577a30e00.jpg" class="card-img-top" alt="Cóctel Old Fashioned">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-morada">CLÁSICO REVISADO</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">10 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Old Fashioned</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    El rey de los clásicos. Bourbon o whisky de centeno fusionado con un toque de azúcar
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/736x/f7/2d/14/f72d148c91409e86ad94f15ba5072444.jpg" class="card-img-top" alt="Cóctel Dry Martini">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-morada">NOCTURNO</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">11 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Dry Martini</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Elegancia minimalista y directa. Ginebra seca enfriada al punto exacto con un sutil toque de vermut seco
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        
+        <div class="tab-pane fade" id="panel-cervezas" role="tabpanel" aria-labelledby="tab-cervezas">
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/1200x/78/c2/26/78c22650778da8ca89c21590a6ee9052.jpg" class="card-img-top" alt="Cerveza Mahou 5 estrellas">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">6 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Mahou 5 estrellas</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Un clásico infalible con cuerpo equilibrado y un amargor suave. Dorada, brillante y con un sabor redondo que nunca falla entre canción y canción.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/736x/25/93/54/259354369d0abdbc29ba7be174e93386.jpg" class="card-img-top" alt="Cerveza Estrella Damm">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">3 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Estrella Damn</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Sabor limpio, suave y mediterráneo con final refrescante.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/736x/b6/9e/da/b69eda9aa492eb6371706c73af74887f.jpg" class="card-img-top" alt="Cerveza Estrella Galicia">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">4,50 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Estrella Galicia</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Dorado brillante, espuma cremosa y marcado carácter lupulado.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/736x/ab/d3/fa/abd3fa6d4e02940c526326181d7d1f74.jpg" class="card-img-top" alt="Cerveza Corona">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">2,50 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Corona</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Ligera, suave y refrescante, ideal con su clásica rodaja de lima.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://i.pinimg.com/736x/08/04/51/08045136520b474aeac04b3809b08a7c.jpg" class="card-img-top" alt="Cerveza Heineken">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">5 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Heineken</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Lager ligera, crujiente y muy refrescante con notas afrutadas.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://images.unsplash.com/photo-1527281400683-1aae777175f8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Copa de whisky y destilados">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-morada">COPA &amp; HIELO</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">9 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Combinados Clásicos</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Whisky, ron, vodka o ginebra con refresco a elección. Medida generosa y servicio rápido en barra.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        
+        <div class="tab-pane fade" id="panel-picoteo" role="tabpanel" aria-labelledby="tab-picoteo">
+          <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDQPB9DXfifz2mmC3q6Vvw7OUdvuKIPbjr7mJRx45dqXxeabd_2MVABizP&s=10" class="card-img-top" alt="Tabla para compartir">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-clara">PARA COMPARTIR</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">14 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Parrillada Velvet</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Parrillada con todas las de la ley. Cortes variados al carbón, jugosos por dentro y con toda su guarnición. Brasa, rock y sabor sin rodeos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Papas rústicas con salsas">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-morada">CALIENTE</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">7,50 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Papas Especiadas</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Papas rústicas crocantes con pimienta negra, hierbas y dos salsas de la casa.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card tarjeta h-100">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Mini hamburguesas de madrugada">
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex justify-content-between align-items-start mb-2">
+                    <span class="badge etiqueta-morada">MADRUGADA</span>
+                    <span class="h5 texto-destacado mb-0 fuente-titulo fw-bold">12 €</span>
+                  </div>
+                  <h2 class="h4 card-title">Dúo de Burgers</h2>
+                  <p class="card-text texto-suave small flex-grow-1">
+                    Dos hamburguesas pequeñas recién hechas con queso fundido y cebolla caramelizada.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="pie-pagina pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4">
+        <div class="col-lg-4">
+          <a class="text-decoration-none texto-crema fs-3 fw-bold d-inline-flex align-items-center gap-2 mb-2 fuente-titulo" href="index.html">
+            <img src="img/flor.png" alt="Logo de The Velvet Lotus" height="50">
+            <span>THE VELVET LOTUS</span>
+          </a>
+          <p class="small mb-3">
+            Club/Bar con estética oscura y elegante. Buena música, tragos firmes y noches largas.
+          </p>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h4 class="h6 texto-crema text-uppercase mb-3">Horarios</h4>
+          <ul class="list-unstyled small d-grid gap-2">
+            <li><strong class="texto-crema">Jueves:</strong> 20:00h – 03:00h</li>
+            <li><strong class="texto-crema">Viernes y Sábado:</strong> 21:00h – 05:30h</li>
+            <li><strong class="texto-destacado">31 Diciembre:</strong> 23:00h – 06:30h</li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3">
+          <h4 class="h6 texto-crema text-uppercase mb-3">Ubicación</h4>
+          <p class="small mb-2">
+            <i class="bi bi-geo-alt me-1 texto-destacado"></i> Calle del Loto, 27<br>Zona Centro
+          </p>
+          <p class="small mb-0">
+            <i class="bi bi-envelope me-1 texto-destacado"></i> contacto@thevelvetlotus.com
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
