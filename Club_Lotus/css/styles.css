@@ -13,7 +13,7 @@
   --borde-suave: rgba(197, 160, 99, 0.25);
 }
 
-/* Estilos base */
+
 body {
   background-color: var(--fondo-base);
   color: var(--texto-crema);
@@ -27,7 +27,7 @@ h1, h2, h3, h4, .fuente-titulo {
   letter-spacing: 0.04em;
 }
 
-/* Título principal de portada */
+
 .titulo-portada {
   font-family: 'Cinzel', serif;
   font-size: clamp(2.8rem, 6.8vw, 5.4rem);
@@ -49,7 +49,7 @@ h1, h2, h3, h4, .fuente-titulo {
   font-weight: 600;
 }
 
-/* Utilidades de color */
+
 .texto-destacado {
   color: var(--color-claro) !important;
 }
@@ -70,7 +70,7 @@ h1, h2, h3, h4, .fuente-titulo {
   background: linear-gradient(135deg, var(--fondo-vino), var(--fondo-oscuro)) !important;
 }
 
-/* Barra de navegación */
+
 .barra-navegacion {
   background-color: #040101;
   backdrop-filter: blur(8px);
@@ -106,7 +106,7 @@ h1, h2, h3, h4, .fuente-titulo {
   filter: invert(88%) sepia(24%) saturate(514%) hue-rotate(348deg) brightness(95%) contrast(90%);
 }
 
-/* Botones */
+
 .boton-principal {
   background-color: var(--color-claro);
   color: var(--fondo-oscuro);
@@ -140,7 +140,7 @@ h1, h2, h3, h4, .fuente-titulo {
   transform: translateY(-2px);
 }
 
-/* Tarjetas */
+
 .tarjeta {
   background-color: var(--fondo-tarjeta);
   color: var(--texto-crema);
@@ -168,7 +168,7 @@ h1, h2, h3, h4, .fuente-titulo {
   box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
 }
 
-/* Etiquetas */
+
 .etiqueta-clara {
   background-color: var(--color-claro);
   color: var(--fondo-oscuro);
@@ -182,7 +182,7 @@ h1, h2, h3, h4, .fuente-titulo {
   font-weight: 500;
 }
 
-/* Portada y cabeceras */
+
 .portada {
   background: url('../img/lotusp.jpg') center/cover no-repeat;
   border-bottom: 1px solid var(--borde-suave);
@@ -196,7 +196,7 @@ h1, h2, h3, h4, .fuente-titulo {
   padding: 6.2rem 0 3rem;
 }
 
-/* Contador */
+
 .caja-contador {
   background-color: var(--fondo-base);
   border: 1px solid var(--borde-suave);
@@ -212,7 +212,7 @@ h1, h2, h3, h4, .fuente-titulo {
   line-height: 1.05;
 }
 
-/* Línea separadora */
+
 .linea-separadora {
   width: 70px;
   height: 2px;
@@ -220,7 +220,7 @@ h1, h2, h3, h4, .fuente-titulo {
   margin: 0.8rem 0 1.25rem;
 }
 
-/* Pestañas de La Carta */
+
 .pestanas-carta .nav-link {
   color: var(--texto-crema);
   background-color: var(--fondo-tarjeta);
@@ -243,7 +243,7 @@ h1, h2, h3, h4, .fuente-titulo {
   border-color: var(--color-claro);
 }
 
-/* Acordeón */
+
 .acordeon-club .accordion-item {
   background-color: var(--fondo-tarjeta);
   color: var(--texto-crema);
@@ -269,7 +269,7 @@ h1, h2, h3, h4, .fuente-titulo {
   filter: invert(88%) sepia(24%) saturate(514%) hue-rotate(348deg) brightness(95%) contrast(90%);
 }
 
-/* Formularios y ventanas modales */
+
 .campo-formulario,
 .selector-formulario {
   background-color: var(--fondo-base);
@@ -302,7 +302,7 @@ h1, h2, h3, h4, .fuente-titulo {
   border-color: var(--borde-suave);
 }
 
-/* Pie de página */
+
 .pie-pagina {
   background-color: var(--fondo-oscuro);
   border-top: 1px solid var(--borde-suave);
